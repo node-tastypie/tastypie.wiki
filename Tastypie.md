@@ -1,0 +1,3 @@
+# Tastypie
+
+Tastypie is a web API library that makes it easier to build complex data driven APIs around the HapiJS web framewokr. While tastypie goes a long way to providing default behavior, the underlying philosophy of the framework is that everything is built to be extended, overridden or swapped out. Most everything the framework is doing can be modified by overloading a class method or changing a couple settings. 
